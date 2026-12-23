@@ -44,8 +44,9 @@
     th { background: #f1f3f5; }
     .sec td { background: #e9ecef; font-weight: bold; }
     td input[type="text"], td textarea { width: 100%; border: 1px dashed #868e96; background: #f8f9fa; font-family: inherit; font-size: 9.5pt; padding: 2px 4px; box-sizing: border-box; }
-  input:placeholder-shown, td input:not([value]), td input[value=""] { background: #fff3cd !important; border: 1.5px solid #f59f00 !important; }
-    .field input:not(:placeholder-shown):not([readonly]), td input[value]:not([value=""]):not(:placeholder-shown) { background: #ebfbee !important; border-color: #40c057 !important; }
+      .card-sheet { background: #f8f9fa !important; border: 1.5px solid #dee2e6 !important; }
+    input:placeholder-shown, input[type="date"]:invalid, td input:not([value]), td input[value=""] { background: #fff9db !important; border: 1.5px solid #f08c00 !important; }
+    .field input:not(:placeholder-shown):not([readonly]):not([type="date"]), .field input[type="date"]:valid, td input[value]:not([value=""]):not(:placeholder-shown) { background: #ebfbee !important; border: 1.5px solid #2f9e44 !important; }
      @media print {
       body { background: #fff; }
       .tabs-bar { display: none !important; }
