@@ -44,12 +44,14 @@
     th { background: #f1f3f5; }
     .sec td { background: #e9ecef; font-weight: bold; }
     td input[type="text"], td textarea { width: 100%; border: 1px dashed #868e96; background: #f8f9fa; font-family: inherit; font-size: 9.5pt; padding: 2px 4px; box-sizing: border-box; }
-    @media print {
+  input:placeholder-shown, td input:not([value]), td input[value=""] { background: #fff3cd !important; border: 1.5px solid #f59f00 !important; }
+    .field input:not(:placeholder-shown):not([readonly]), td input[value]:not([value=""]):not(:placeholder-shown) { background: #ebfbee !important; border-color: #40c057 !important; }
+     @media print {
       body { background: #fff; }
       .tabs-bar { display: none !important; }
       .sheet { display: none !important; box-shadow: none; margin: 0; padding: 0; max-width: 100%; }
       .sheet.active { display: block !important; }
-      td input[type="text"], td textarea { border: none; background: transparent; padding: 0; }
+      input, td input[type="text"], td textarea { border: none !important; background: transparent !important; padding: 0; }
     }
   </style>
 </head>
