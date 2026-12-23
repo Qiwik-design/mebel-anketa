@@ -102,7 +102,7 @@
       <div class="field-row">
         <div class="field w-s"><label for="in_pass_series">Серия:</label><input type="text" id="in_pass_series" inputmode="numeric" placeholder="6015" oninput="digitsOnly(this, 4); sync()"></div>
         <div class="field w-m"><label for="in_pass_num">Номер:</label><input type="text" id="in_pass_num" inputmode="numeric" placeholder="123456" oninput="digitsOnly(this, 6); sync()"></div>
-        <div class="field"><label for="in_pass_date">Дата выдачи:</label><input type="date" id="in_pass_date" max="9999-12-31" oninput="sync()"></div>
+        <div class="field"><label for="in_pass_date">Дата выдачи:</label><input type="date" id="in_pass_date" required oninput="sync()"></div>
       </div>
       <div class="field"><label for="in_pass_by">Кем выдан:</label><input type="text" id="in_pass_by" placeholder="Отделом УФМС..." oninput="sync()"></div>
     </div>
